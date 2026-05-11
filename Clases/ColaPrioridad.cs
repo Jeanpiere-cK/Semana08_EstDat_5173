@@ -9,8 +9,8 @@ namespace Clases
 {
     public class ColaPrioridad
     {
-        public Nodo frente = null;
-        public Nodo final = null;
+        public Nodo frente = null;//Inicio y final de la cola
+        public Nodo final = null;//
         public void Encolar(Persona p)
         {
             //1. Crear el Nodo
