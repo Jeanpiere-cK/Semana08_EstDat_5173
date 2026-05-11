@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Clases/Clases.csproj" />
+  <Project Path="Ejecución/Ejecución.csproj" />
+  <Project Path="Forms/Forms.csproj" />
+</Solution>
